@@ -11,6 +11,7 @@ Found with **Sir Revizor** — our closed code-security analysis and execution-v
   - **Post-embargo resolution:** Once the embargo concludes, a numbered case is either unveiled with a link to the vendor patch (`"Case #NNN is Project X..."`) under `disclosures/published/`, or permanently closed with the notice: *"Despite expiration of the embargo period, at the maintainer's request we do not disclose the project name or technical details, respecting their right to confidentiality."*
 - **[`disclosures/published/`](disclosures/published/)** — full technical reports and public upstream links:
   - **[`wasm-bindgen` CLI (#5459, #5460, PR #5461)](disclosures/published/wasm-bindgen-robustness.md)** — two execution-verified robustness defects (non-security panics on malformed WASM input, reported publicly with minimal 11-byte WASM reproducers).
+  - **[`webxtism` host runtime (3 findings, fixed)](disclosures/published/webxtism-robustness.md)** — guest-triggered host panics and missing-limits hang, all fixed by the maintainer and re-verified by execution (embargo lifted).
 
 ## Policy
 

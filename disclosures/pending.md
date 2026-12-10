@@ -37,10 +37,10 @@ Every numbered case moves through these statuses in order:
 - **Verification:** Execution-verified findings acknowledged by maintainer; patch scheduled for upcoming release.
 
 **Case #002 — Rust / WebAssembly Host Library**
-- **Status:** `embargo since 2026-10-22`
+- **Status:** `published 2026-12-10` — Case #002 is project `anlumo/webxtism`; vulnerabilities (guest-triggered host aborts, missing-limits hang) were identified and fixed — full technical report and vendor patch: `disclosures/published/webxtism-robustness.md`.
 - **Reports sent:** 2026-10-22 (3 execution-verified findings with reproducible PoC harness)
-- **Embargo window:** 2026-10-22 → guidance end 2027-01-22 (90 days)
-- **Verification:** Reproducible local execution traces delivered privately to maintainer; re-verification of patch offered.
+- **Embargo window:** 2026-10-22 → lifted by the maintainer (may be published at any time)
+- **Verification:** Reproducible local execution traces delivered privately to maintainer; patch re-verified by execution (pins `195c1a6`, `b456fb8`).
 
 **Case #003 — Solidity Smart-Contract Library**
 - **Status:** `in work`
